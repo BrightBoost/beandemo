@@ -12,6 +12,10 @@ public class DemoApplication {
         for(String beanName : ac.getBeanDefinitionNames()) {
             System.out.println("Bean: " + beanName);
         }
+
+        Spell spell = ac.getBean(Spell.class);
+        System.out.println(spell.getDescription());
+
 	}
 
 }

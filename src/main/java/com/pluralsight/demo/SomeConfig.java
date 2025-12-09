@@ -6,10 +6,10 @@ import org.springframework.stereotype.Component;
 
 @Configuration
 public class SomeConfig {
-    @Bean
-    public String normallyStringsArentBeans() {
-        return "Blabla";
-    }
+//    @Bean
+//    public String normallyStringsArentBeans() {
+//        return "Blabla";
+//    }
 
     @Bean
     public Integer test() {
